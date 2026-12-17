@@ -1,0 +1,20 @@
+{
+  "application_version": "1.0.0",
+  "evidence_ids": [
+    "EV-013-A-1",
+    "EV-013-A-2",
+    "EV-013-D-1",
+    "EV-013-CONFIG",
+    "EV-013-JOB"
+  ],
+  "expected_resolution": "Enable deduplication by stable correlation ID and reconcile retry acknowledgments",
+  "expected_root_cause": "Application retried an acknowledged job without deduplication",
+  "incident_id": "INC-013",
+  "modality": "CT",
+  "scenario_id": "SCN-013",
+  "symptoms": [
+    "DUPLICATE_JOB"
+  ],
+  "synthetic": true,
+  "title": "Duplicate job caused by retries"
+}

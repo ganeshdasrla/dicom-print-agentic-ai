@@ -1,0 +1,1 @@
+{"evidence_id":"EV-011-D-1","timestamp":"2026-01-01T00:11:00Z","level":"ERROR","job_id":"JOB-011","scenario_id":"SCN-011","component":"simulated_dimse","event":"N_CREATE_LAYOUT_REJECTED","message":"SIMULATED ONLY: N_CREATE_LAYOUT_REJECTED. Layout requests zero columns","modality":"DXR","application_version":"1.0.0","synthetic":true,"protocol_origin":"simulated"}

@@ -1,0 +1,20 @@
+{
+  "application_version": "1.0.0",
+  "evidence_ids": [
+    "EV-006-A-1",
+    "EV-006-A-2",
+    "EV-006-D-1",
+    "EV-006-CONFIG",
+    "EV-006-JOB"
+  ],
+  "expected_resolution": "Select 14INX17IN supported by the synthetic peer",
+  "expected_root_cause": "Selected film size is absent from the synthetic peer profile",
+  "incident_id": "INC-006",
+  "modality": "DXR",
+  "scenario_id": "SCN-006",
+  "symptoms": [
+    "FILM_SIZE_UNSUPPORTED"
+  ],
+  "synthetic": true,
+  "title": "Unsupported film size"
+}

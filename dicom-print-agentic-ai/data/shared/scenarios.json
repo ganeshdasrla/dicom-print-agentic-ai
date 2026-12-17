@@ -1,0 +1,369 @@
+[
+  {
+    "application_log": "diagnostic/application_logs/SCN-001.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-001.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-001.jsonl",
+    "evaluation_case_id": "EVAL-001",
+    "evidence_ids": [
+      "EV-001-A-1",
+      "EV-001-A-2",
+      "EV-001-D-1",
+      "EV-001-CONFIG",
+      "EV-001-JOB"
+    ],
+    "incident_id": "INC-001",
+    "job_ids": [
+      "JOB-001"
+    ],
+    "modality": "MR",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-001",
+    "synthetic": true,
+    "title": "Successful MR configuration"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-002.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-002.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-002.jsonl",
+    "evaluation_case_id": "EVAL-002",
+    "evidence_ids": [
+      "EV-002-A-1",
+      "EV-002-A-2",
+      "EV-002-D-1",
+      "EV-002-CONFIG",
+      "EV-002-JOB"
+    ],
+    "incident_id": "INC-002",
+    "job_ids": [
+      "JOB-002"
+    ],
+    "modality": "CT",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-002",
+    "synthetic": true,
+    "title": "Successful CT print job"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-003.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-003.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-003.jsonl",
+    "evaluation_case_id": "EVAL-003",
+    "evidence_ids": [
+      "EV-003-A-1",
+      "EV-003-A-2",
+      "EV-003-D-1",
+      "EV-003-CONFIG",
+      "EV-003-JOB"
+    ],
+    "incident_id": "INC-003",
+    "job_ids": [
+      "JOB-003"
+    ],
+    "modality": "DXR",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-003",
+    "synthetic": true,
+    "title": "Successful DXR print job"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-004.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-004.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-004.jsonl",
+    "evaluation_case_id": "EVAL-004",
+    "evidence_ids": [
+      "EV-004-A-1",
+      "EV-004-A-2",
+      "EV-004-D-1",
+      "EV-004-CONFIG",
+      "EV-004-JOB"
+    ],
+    "incident_id": "INC-004",
+    "job_ids": [
+      "JOB-004"
+    ],
+    "modality": "MR",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-004",
+    "synthetic": true,
+    "title": "Incorrect AE Title"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-005.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-005.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-005.jsonl",
+    "evaluation_case_id": "EVAL-005",
+    "evidence_ids": [
+      "EV-005-A-1",
+      "EV-005-A-2",
+      "EV-005-D-1",
+      "EV-005-CONFIG",
+      "EV-005-JOB"
+    ],
+    "incident_id": "INC-005",
+    "job_ids": [
+      "JOB-005"
+    ],
+    "modality": "CT",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-005",
+    "synthetic": true,
+    "title": "Invalid application IP and port"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-006.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-006.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-006.jsonl",
+    "evaluation_case_id": "EVAL-006",
+    "evidence_ids": [
+      "EV-006-A-1",
+      "EV-006-A-2",
+      "EV-006-D-1",
+      "EV-006-CONFIG",
+      "EV-006-JOB"
+    ],
+    "incident_id": "INC-006",
+    "job_ids": [
+      "JOB-006"
+    ],
+    "modality": "DXR",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-006",
+    "synthetic": true,
+    "title": "Unsupported film size"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-007.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-007.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-007.jsonl",
+    "evaluation_case_id": "EVAL-007",
+    "evidence_ids": [
+      "EV-007-A-1",
+      "EV-007-A-2",
+      "EV-007-D-1",
+      "EV-007-CONFIG",
+      "EV-007-JOB"
+    ],
+    "incident_id": "INC-007",
+    "job_ids": [
+      "JOB-007"
+    ],
+    "modality": "MR",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-007",
+    "synthetic": true,
+    "title": "Invalid Image Box attributes"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-008.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-008.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-008.jsonl",
+    "evaluation_case_id": "EVAL-008",
+    "evidence_ids": [
+      "EV-008-A-1",
+      "EV-008-A-2",
+      "EV-008-D-1",
+      "EV-008-CONFIG",
+      "EV-008-JOB"
+    ],
+    "incident_id": "INC-008",
+    "job_ids": [
+      "JOB-008"
+    ],
+    "modality": "CT",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-008",
+    "synthetic": true,
+    "title": "DICOM association rejection"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-009.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-009.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-009.jsonl",
+    "evaluation_case_id": "EVAL-009",
+    "evidence_ids": [
+      "EV-009-A-1",
+      "EV-009-A-2",
+      "EV-009-D-1",
+      "EV-009-CONFIG",
+      "EV-009-JOB"
+    ],
+    "incident_id": "INC-009",
+    "job_ids": [
+      "JOB-009"
+    ],
+    "modality": "CT",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-009",
+    "synthetic": true,
+    "title": "DICOM communication timeout"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-010.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-010.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-010.jsonl",
+    "evaluation_case_id": "EVAL-010",
+    "evidence_ids": [
+      "EV-010-A-1",
+      "EV-010-A-2",
+      "EV-010-D-1",
+      "EV-010-CONFIG",
+      "EV-010-JOB"
+    ],
+    "incident_id": "INC-010",
+    "job_ids": [
+      "JOB-010"
+    ],
+    "modality": "MR",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-010",
+    "synthetic": true,
+    "title": "Missing mandatory configuration"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-011.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-011.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-011.jsonl",
+    "evaluation_case_id": "EVAL-011",
+    "evidence_ids": [
+      "EV-011-A-1",
+      "EV-011-A-2",
+      "EV-011-D-1",
+      "EV-011-CONFIG",
+      "EV-011-JOB"
+    ],
+    "incident_id": "INC-011",
+    "job_ids": [
+      "JOB-011"
+    ],
+    "modality": "DXR",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-011",
+    "synthetic": true,
+    "title": "Invalid print layout"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-012.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-012.json",
+      "diagnostic/configurations/CFG-012-BEFORE.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-012.jsonl",
+    "evaluation_case_id": "EVAL-012",
+    "evidence_ids": [
+      "EV-012-A-1",
+      "EV-012-A-2",
+      "EV-012-D-1",
+      "EV-012-CONFIG",
+      "EV-012-JOB"
+    ],
+    "incident_id": "INC-012",
+    "job_ids": [
+      "JOB-012"
+    ],
+    "modality": "MR",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-012",
+    "synthetic": true,
+    "title": "Configuration incompatibility after upgrade"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-013.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-013.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-013.jsonl",
+    "evaluation_case_id": "EVAL-013",
+    "evidence_ids": [
+      "EV-013-A-1",
+      "EV-013-A-2",
+      "EV-013-D-1",
+      "EV-013-CONFIG",
+      "EV-013-JOB"
+    ],
+    "incident_id": "INC-013",
+    "job_ids": [
+      "JOB-013"
+    ],
+    "modality": "CT",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-013",
+    "synthetic": true,
+    "title": "Duplicate job caused by retries"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-014.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-014.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-014.jsonl",
+    "evaluation_case_id": "EVAL-014",
+    "evidence_ids": [
+      "EV-014-A-1",
+      "EV-014-A-2",
+      "EV-014-D-1",
+      "EV-014-CONFIG",
+      "EV-014-JOB"
+    ],
+    "incident_id": "INC-014",
+    "job_ids": [
+      "JOB-014"
+    ],
+    "modality": "DXR",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-014",
+    "synthetic": true,
+    "title": "Application exception during processing"
+  },
+  {
+    "application_log": "diagnostic/application_logs/SCN-015.jsonl",
+    "configuration_references": [
+      "diagnostic/configurations/CFG-015.json",
+      "diagnostic/configurations/CFG-015-CT.json"
+    ],
+    "dicom_log": "diagnostic/dicom_logs/SCN-015.jsonl",
+    "evaluation_case_id": "EVAL-015",
+    "evidence_ids": [
+      "EV-015-A-1",
+      "EV-015-A-2",
+      "EV-015-D-1",
+      "EV-015-A-3",
+      "EV-015-D-2",
+      "EV-015-CT-CONFIG",
+      "EV-015-CT-JOB",
+      "EV-015-CONFIG",
+      "EV-015-JOB"
+    ],
+    "incident_id": "INC-015",
+    "job_ids": [
+      "JOB-015",
+      "JOB-015-CT"
+    ],
+    "modality": "MR",
+    "protocol_origin": "simulated",
+    "scenario_id": "SCN-015",
+    "synthetic": true,
+    "title": "MR fails while CT succeeds"
+  }
+]

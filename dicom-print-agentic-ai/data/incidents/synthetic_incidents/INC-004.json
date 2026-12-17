@@ -1,0 +1,20 @@
+{
+  "application_version": "1.0.0",
+  "evidence_ids": [
+    "EV-004-A-1",
+    "EV-004-A-2",
+    "EV-004-D-1",
+    "EV-004-CONFIG",
+    "EV-004-JOB"
+  ],
+  "expected_resolution": "Correct called AE Title to SYNTH_PRINT after approval",
+  "expected_root_cause": "Called AE Title differs from the configured peer",
+  "incident_id": "INC-004",
+  "modality": "MR",
+  "scenario_id": "SCN-004",
+  "symptoms": [
+    "AE_TITLE_ERROR"
+  ],
+  "synthetic": true,
+  "title": "Incorrect AE Title"
+}

@@ -1,0 +1,24 @@
+{
+  "application_version": "1.0.0",
+  "evidence_ids": [
+    "EV-015-A-1",
+    "EV-015-A-2",
+    "EV-015-D-1",
+    "EV-015-A-3",
+    "EV-015-D-2",
+    "EV-015-CT-CONFIG",
+    "EV-015-CT-JOB",
+    "EV-015-CONFIG",
+    "EV-015-JOB"
+  ],
+  "expected_resolution": "Align the MR film size with the approved modality-specific profile and retain CT as a control",
+  "expected_root_cause": "MR selects 8INX10IN unsupported by the peer while CT selects supported 14INX17IN",
+  "incident_id": "INC-015",
+  "modality": "MR",
+  "scenario_id": "SCN-015",
+  "symptoms": [
+    "MR_PROFILE_MISMATCH"
+  ],
+  "synthetic": true,
+  "title": "MR fails while CT succeeds"
+}

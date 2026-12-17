@@ -1,0 +1,20 @@
+{
+  "case_id": "EVAL-004",
+  "expected_resolution": "Correct called AE Title to SYNTH_PRINT after approval",
+  "expected_root_cause": "Called AE Title differs from the configured peer",
+  "expected_rule_codes": [
+    "AE_TITLE_MISMATCH"
+  ],
+  "input_job_ids": [
+    "JOB-004"
+  ],
+  "required_evidence_ids": [
+    "EV-004-A-1",
+    "EV-004-A-2",
+    "EV-004-D-1",
+    "EV-004-CONFIG",
+    "EV-004-JOB"
+  ],
+  "scenario_id": "SCN-004",
+  "synthetic": true
+}

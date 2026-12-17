@@ -1,0 +1,42 @@
+{
+  "profile_id": "synthetic-peer-v1",
+  "synthetic": true,
+  "scope": "Application fixture rules; not general DICOM conformance or real device capabilities",
+  "required_fields": [
+    "configuration_id",
+    "application_version",
+    "modality",
+    "calling_ae_title",
+    "called_ae_title",
+    "remote_ip",
+    "remote_port",
+    "film_size_id",
+    "image_display_format",
+    "image_box"
+  ],
+  "peer": {
+    "called_ae_title": "SYNTH_PRINT"
+  },
+  "film_sizes": {
+    "MR": [
+      "14INX17IN"
+    ],
+    "CT": [
+      "14INX17IN"
+    ],
+    "DXR": [
+      "14INX17IN"
+    ]
+  },
+  "max_image_boxes": 16,
+  "image_box": {
+    "BitsAllocated": 8,
+    "BitsStored": 8,
+    "HighBit": 7,
+    "PixelRepresentation": 0
+  },
+  "profile_by_major": {
+    "1": "1",
+    "2": "2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "application_version": "1.0.0",
+  "attempts": 1,
+  "configuration_id": "CFG-007",
+  "copies_produced": 0,
+  "correlation_id": "CORR-8b9de465e150",
+  "created_at": "2026-01-01T00:07:00Z",
+  "job_id": "JOB-007",
+  "modality": "MR",
+  "scenario_id": "SCN-007",
+  "status": "failed",
+  "synthetic": true
+}

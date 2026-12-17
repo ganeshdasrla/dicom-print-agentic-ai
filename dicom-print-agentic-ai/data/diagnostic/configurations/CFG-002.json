@@ -1,0 +1,21 @@
+{
+  "application_version": "1.0.0",
+  "called_ae_title": "SYNTH_PRINT",
+  "calling_ae_title": "SYNTH_CT",
+  "configuration_id": "CFG-002",
+  "deduplicate_retries": true,
+  "film_size_id": "14INX17IN",
+  "image_box": {
+    "BitsAllocated": 8,
+    "BitsStored": 8,
+    "HighBit": 7,
+    "PixelRepresentation": 0
+  },
+  "image_display_format": "STANDARD\\2,2",
+  "modality": "CT",
+  "profile_version": "1",
+  "remote_ip": "192.0.2.10",
+  "remote_port": 11112,
+  "retry_count": 0,
+  "timeout_seconds": 30.0
+}

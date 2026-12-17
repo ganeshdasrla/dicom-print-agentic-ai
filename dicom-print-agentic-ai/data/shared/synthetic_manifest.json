@@ -1,0 +1,9 @@
+{
+  "generator_version": "1.0",
+  "print_job_count": 16,
+  "protocol_origin": "simulated; no protocol implementation or network used",
+  "scenario_count": 15,
+  "seed": 42,
+  "synthetic": true,
+  "timestamp_policy": "fixed 2026-01-01 UTC plus scenario offset"
+}

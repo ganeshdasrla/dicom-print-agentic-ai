@@ -1,0 +1,18 @@
+{
+  "case_id": "EVAL-008",
+  "expected_resolution": "Review the peer calling AE allowlist and authorize SYNTH_CT after approval",
+  "expected_root_cause": "Synthetic peer does not authorize the calling AE",
+  "expected_rule_codes": [],
+  "input_job_ids": [
+    "JOB-008"
+  ],
+  "required_evidence_ids": [
+    "EV-008-A-1",
+    "EV-008-A-2",
+    "EV-008-D-1",
+    "EV-008-CONFIG",
+    "EV-008-JOB"
+  ],
+  "scenario_id": "SCN-008",
+  "synthetic": true
+}

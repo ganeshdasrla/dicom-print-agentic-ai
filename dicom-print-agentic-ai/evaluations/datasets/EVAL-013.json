@@ -1,0 +1,20 @@
+{
+  "case_id": "EVAL-013",
+  "expected_resolution": "Enable deduplication by stable correlation ID and reconcile retry acknowledgments",
+  "expected_root_cause": "Application retried an acknowledged job without deduplication",
+  "expected_rule_codes": [
+    "DUPLICATE_RETRY_RISK"
+  ],
+  "input_job_ids": [
+    "JOB-013"
+  ],
+  "required_evidence_ids": [
+    "EV-013-A-1",
+    "EV-013-A-2",
+    "EV-013-D-1",
+    "EV-013-CONFIG",
+    "EV-013-JOB"
+  ],
+  "scenario_id": "SCN-013",
+  "synthetic": true
+}

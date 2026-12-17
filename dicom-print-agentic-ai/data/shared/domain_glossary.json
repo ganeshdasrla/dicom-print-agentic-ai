@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0",
+  "relation_policy": "related_terms are associative links, not equivalence assertions. Synonyms are scoped to each canonical term. Future typed edges may add broader/narrower/depends_on relations.",
+  "terms": [
+    {
+      "term_id": "MR",
+      "standard_term": "Magnetic Resonance",
+      "abbreviations": [
+        "MR"
+      ],
+      "approved_synonyms": [
+        "magnetic resonance imaging modality"
+      ],
+      "related_terms": [
+        "CT",
+        "DXR"
+      ],
+      "definition": "Business modality for magnetic resonance imaging; modality-specific application profiles remain distinct.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "CT",
+      "standard_term": "Computed Tomography",
+      "abbreviations": [
+        "CT"
+      ],
+      "approved_synonyms": [],
+      "related_terms": [
+        "MR",
+        "DXR"
+      ],
+      "definition": "Business modality for computed tomography imaging.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "DXR",
+      "standard_term": "Digital X-ray (application category)",
+      "abbreviations": [
+        "DXR"
+      ],
+      "approved_synonyms": [],
+      "related_terms": [
+        "MR",
+        "CT"
+      ],
+      "definition": "Application category for digital X-ray. DXR is not asserted to be a DICOM Modality value; DX and CR retain their own meanings.",
+      "source_references": [
+        "Project Phase 1 application vocabulary"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "AE_TITLE",
+      "standard_term": "Application Entity Title",
+      "abbreviations": [
+        "AE"
+      ],
+      "approved_synonyms": [
+        "AE Title"
+      ],
+      "related_terms": [
+        "SCU",
+        "SCP",
+        "ASSOCIATION"
+      ],
+      "definition": "Identifier used to name an application entity. Calling and called titles identify different roles and are not interchangeable.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "SCU",
+      "standard_term": "Service Class User",
+      "abbreviations": [
+        "SCU"
+      ],
+      "approved_synonyms": [],
+      "related_terms": [
+        "SCP",
+        "SOP_CLASS"
+      ],
+      "definition": "Application role that invokes a DICOM service.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "SCP",
+      "standard_term": "Service Class Provider",
+      "abbreviations": [
+        "SCP"
+      ],
+      "approved_synonyms": [],
+      "related_terms": [
+        "SCU",
+        "SOP_CLASS"
+      ],
+      "definition": "Application role that provides a DICOM service.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "ASSOCIATION",
+      "standard_term": "DICOM association",
+      "abbreviations": [],
+      "approved_synonyms": [],
+      "related_terms": [
+        "AE_TITLE",
+        "SCU",
+        "SCP"
+      ],
+      "definition": "Negotiated DICOM application communication relationship. Association acceptance alone does not prove print success.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "SOP_CLASS",
+      "standard_term": "Service-Object Pair Class",
+      "abbreviations": [
+        "SOP"
+      ],
+      "approved_synonyms": [
+        "SOP Class"
+      ],
+      "related_terms": [
+        "FILM_SESSION",
+        "FILM_BOX",
+        "IMAGE_BOX"
+      ],
+      "definition": "Defines an information object and associated services; SOP Class and SOP Instance are distinct concepts.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "FILM_SESSION",
+      "standard_term": "Basic Film Session",
+      "abbreviations": [],
+      "approved_synonyms": [
+        "Film Session"
+      ],
+      "related_terms": [
+        "FILM_BOX",
+        "N_CREATE"
+      ],
+      "definition": "Print management object grouping film boxes and session-level print parameters.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "FILM_BOX",
+      "standard_term": "Basic Film Box",
+      "abbreviations": [],
+      "approved_synonyms": [
+        "Film Box"
+      ],
+      "related_terms": [
+        "FILM_SESSION",
+        "IMAGE_BOX",
+        "FILM_SIZE",
+        "DISPLAY_FORMAT"
+      ],
+      "definition": "Print management object describing a film sheet and its image layout.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "IMAGE_BOX",
+      "standard_term": "Basic Grayscale Image Box",
+      "abbreviations": [],
+      "approved_synonyms": [
+        "Image Box"
+      ],
+      "related_terms": [
+        "FILM_BOX",
+        "N_SET"
+      ],
+      "definition": "Object specifying image placement and image pixel attributes for a film box; not an application configuration container.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "N_CREATE",
+      "standard_term": "N-CREATE",
+      "abbreviations": [],
+      "approved_synonyms": [],
+      "related_terms": [
+        "FILM_SESSION",
+        "FILM_BOX"
+      ],
+      "definition": "Normalized DIMSE service to create a managed SOP Instance where supported.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "N_SET",
+      "standard_term": "N-SET",
+      "abbreviations": [],
+      "approved_synonyms": [],
+      "related_terms": [
+        "IMAGE_BOX"
+      ],
+      "definition": "Normalized DIMSE service to modify attributes of a managed SOP Instance where supported.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "N_ACTION",
+      "standard_term": "N-ACTION",
+      "abbreviations": [],
+      "approved_synonyms": [],
+      "related_terms": [
+        "FILM_BOX",
+        "PRINT_JOB"
+      ],
+      "definition": "Normalized DIMSE action service; for print management, an applicable action requests printing. An acknowledgment is not proof of physical output.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "N_GET",
+      "standard_term": "N-GET",
+      "abbreviations": [],
+      "approved_synonyms": [],
+      "related_terms": [
+        "SOP_CLASS"
+      ],
+      "definition": "Normalized DIMSE service to retrieve attributes of a managed SOP Instance where supported.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "PRINT_JOB",
+      "standard_term": "Application Print Job",
+      "abbreviations": [],
+      "approved_synonyms": [
+        "application print request"
+      ],
+      "related_terms": [
+        "DICOM_PRINT_JOB",
+        "N_ACTION",
+        "CONFIG_MISMATCH"
+      ],
+      "definition": "Application-level request with correlation ID and retry metadata. Not automatically equivalent to the optional DICOM Print Job SOP Instance.",
+      "source_references": [
+        "Project Phase 1 application vocabulary"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "DICOM_PRINT_JOB",
+      "standard_term": "DICOM Print Job SOP Instance",
+      "abbreviations": [],
+      "approved_synonyms": [],
+      "related_terms": [
+        "PRINT_JOB",
+        "SOP_CLASS"
+      ],
+      "definition": "DICOM managed print job object with service-defined attributes; distinct from the application record used by Phase 1.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "FILM_SIZE",
+      "standard_term": "Film Size ID",
+      "abbreviations": [],
+      "approved_synonyms": [],
+      "related_terms": [
+        "FILM_BOX"
+      ],
+      "definition": "Attribute (2010,0050) selecting a film size. Supported values depend on the peer's documented capabilities.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "DISPLAY_FORMAT",
+      "standard_term": "Image Display Format",
+      "abbreviations": [],
+      "approved_synonyms": [],
+      "related_terms": [
+        "FILM_BOX",
+        "IMAGE_BOX"
+      ],
+      "definition": "Attribute (2010,0010) describing layout, including STANDARD backslash columns,rows; supported layouts depend on the peer.",
+      "source_references": [
+        "https://dicom.nema.org/medical/dicom/current/output/html/part04.html#chapter_H",
+        "https://dicom.nema.org/medical/dicom/current/output/html/part06.html"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    },
+    {
+      "term_id": "CONFIG_MISMATCH",
+      "standard_term": "Configuration mismatch",
+      "abbreviations": [],
+      "approved_synonyms": [],
+      "related_terms": [
+        "AE_TITLE",
+        "FILM_SIZE",
+        "DISPLAY_FORMAT"
+      ],
+      "definition": "Application settings differ from the approved peer or software profile; requires version-specific supporting evidence.",
+      "source_references": [
+        "Project Phase 1 application vocabulary"
+      ],
+      "review_status": "initial_definition_requires_domain_review"
+    }
+  ]
+}

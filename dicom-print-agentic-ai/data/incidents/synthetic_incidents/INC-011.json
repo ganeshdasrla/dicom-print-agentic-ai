@@ -1,0 +1,20 @@
+{
+  "application_version": "1.0.0",
+  "evidence_ids": [
+    "EV-011-A-1",
+    "EV-011-A-2",
+    "EV-011-D-1",
+    "EV-011-CONFIG",
+    "EV-011-JOB"
+  ],
+  "expected_resolution": "Use STANDARD\\2,2 within the synthetic image box capacity",
+  "expected_root_cause": "Layout requests zero columns",
+  "incident_id": "INC-011",
+  "modality": "DXR",
+  "scenario_id": "SCN-011",
+  "symptoms": [
+    "LAYOUT_INVALID"
+  ],
+  "synthetic": true,
+  "title": "Invalid print layout"
+}

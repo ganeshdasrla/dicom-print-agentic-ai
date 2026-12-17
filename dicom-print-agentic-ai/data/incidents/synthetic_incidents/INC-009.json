@@ -1,0 +1,20 @@
+{
+  "application_version": "1.0.0",
+  "evidence_ids": [
+    "EV-009-A-1",
+    "EV-009-A-2",
+    "EV-009-D-1",
+    "EV-009-CONFIG",
+    "EV-009-JOB"
+  ],
+  "expected_resolution": "Review application response timing and approved timeout policy; retry only with deduplication",
+  "expected_root_cause": "Peer response delay of 45 seconds exceeds the 30 second application timeout",
+  "incident_id": "INC-009",
+  "modality": "CT",
+  "scenario_id": "SCN-009",
+  "symptoms": [
+    "COMMUNICATION_TIMEOUT"
+  ],
+  "synthetic": true,
+  "title": "DICOM communication timeout"
+}

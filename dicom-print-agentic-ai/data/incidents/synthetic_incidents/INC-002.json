@@ -1,0 +1,20 @@
+{
+  "application_version": "1.0.0",
+  "evidence_ids": [
+    "EV-002-A-1",
+    "EV-002-A-2",
+    "EV-002-D-1",
+    "EV-002-CONFIG",
+    "EV-002-JOB"
+  ],
+  "expected_resolution": "Retain successful job as a comparison baseline",
+  "expected_root_cause": "No fault; CT job completed",
+  "incident_id": "INC-002",
+  "modality": "CT",
+  "scenario_id": "SCN-002",
+  "symptoms": [
+    "PRINT_COMPLETE"
+  ],
+  "synthetic": true,
+  "title": "Successful CT print job"
+}

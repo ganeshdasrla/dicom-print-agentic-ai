@@ -1,0 +1,20 @@
+{
+  "application_version": "1.0.0",
+  "evidence_ids": [
+    "EV-014-A-1",
+    "EV-014-A-2",
+    "EV-014-D-1",
+    "EV-014-CONFIG",
+    "EV-014-JOB"
+  ],
+  "expected_resolution": "Investigate RenderPipelineError in the software render pipeline and apply a verified software fix",
+  "expected_root_cause": "Synthetic render pipeline raises RenderPipelineError before N-ACTION",
+  "incident_id": "INC-014",
+  "modality": "DXR",
+  "scenario_id": "SCN-014",
+  "symptoms": [
+    "APPLICATION_EXCEPTION"
+  ],
+  "synthetic": true,
+  "title": "Application exception during processing"
+}

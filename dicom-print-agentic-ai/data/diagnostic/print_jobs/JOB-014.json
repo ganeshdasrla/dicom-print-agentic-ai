@@ -1,0 +1,13 @@
+{
+  "application_version": "1.0.0",
+  "attempts": 1,
+  "configuration_id": "CFG-014",
+  "copies_produced": 0,
+  "correlation_id": "CORR-b74d32e70629",
+  "created_at": "2026-01-01T00:14:00Z",
+  "job_id": "JOB-014",
+  "modality": "DXR",
+  "scenario_id": "SCN-014",
+  "status": "failed",
+  "synthetic": true
+}

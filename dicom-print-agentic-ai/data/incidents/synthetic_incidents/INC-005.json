@@ -1,0 +1,20 @@
+{
+  "application_version": "1.0.0",
+  "evidence_ids": [
+    "EV-005-A-1",
+    "EV-005-A-2",
+    "EV-005-D-1",
+    "EV-005-CONFIG",
+    "EV-005-JOB"
+  ],
+  "expected_resolution": "Restore documented peer address and port after approval",
+  "expected_root_cause": "Malformed IP address and out-of-range port",
+  "incident_id": "INC-005",
+  "modality": "CT",
+  "scenario_id": "SCN-005",
+  "symptoms": [
+    "ENDPOINT_INVALID"
+  ],
+  "synthetic": true,
+  "title": "Invalid application IP and port"
+}

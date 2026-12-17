@@ -1,0 +1,20 @@
+{
+  "case_id": "EVAL-007",
+  "expected_resolution": "Set BitsStored and HighBit consistently with BitsAllocated",
+  "expected_root_cause": "BitsStored exceeds BitsAllocated in the synthetic image box",
+  "expected_rule_codes": [
+    "INVALID_IMAGE_BOX"
+  ],
+  "input_job_ids": [
+    "JOB-007"
+  ],
+  "required_evidence_ids": [
+    "EV-007-A-1",
+    "EV-007-A-2",
+    "EV-007-D-1",
+    "EV-007-CONFIG",
+    "EV-007-JOB"
+  ],
+  "scenario_id": "SCN-007",
+  "synthetic": true
+}

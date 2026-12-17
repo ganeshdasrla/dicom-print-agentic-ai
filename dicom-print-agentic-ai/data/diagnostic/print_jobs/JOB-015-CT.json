@@ -1,0 +1,13 @@
+{
+  "application_version": "1.0.0",
+  "attempts": 1,
+  "configuration_id": "CFG-015-CT",
+  "copies_produced": 1,
+  "correlation_id": "CORR-b38aa65ed389-CT",
+  "created_at": "2026-01-01T00:15:00Z",
+  "job_id": "JOB-015-CT",
+  "modality": "CT",
+  "scenario_id": "SCN-015",
+  "status": "succeeded",
+  "synthetic": true
+}

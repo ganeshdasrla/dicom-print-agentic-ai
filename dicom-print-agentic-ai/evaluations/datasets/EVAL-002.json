@@ -1,0 +1,18 @@
+{
+  "case_id": "EVAL-002",
+  "expected_resolution": "Retain successful job as a comparison baseline",
+  "expected_root_cause": "No fault; CT job completed",
+  "expected_rule_codes": [],
+  "input_job_ids": [
+    "JOB-002"
+  ],
+  "required_evidence_ids": [
+    "EV-002-A-1",
+    "EV-002-A-2",
+    "EV-002-D-1",
+    "EV-002-CONFIG",
+    "EV-002-JOB"
+  ],
+  "scenario_id": "SCN-002",
+  "synthetic": true
+}

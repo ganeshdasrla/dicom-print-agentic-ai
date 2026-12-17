@@ -1,0 +1,18 @@
+{
+  "case_id": "EVAL-014",
+  "expected_resolution": "Investigate RenderPipelineError in the software render pipeline and apply a verified software fix",
+  "expected_root_cause": "Synthetic render pipeline raises RenderPipelineError before N-ACTION",
+  "expected_rule_codes": [],
+  "input_job_ids": [
+    "JOB-014"
+  ],
+  "required_evidence_ids": [
+    "EV-014-A-1",
+    "EV-014-A-2",
+    "EV-014-D-1",
+    "EV-014-CONFIG",
+    "EV-014-JOB"
+  ],
+  "scenario_id": "SCN-014",
+  "synthetic": true
+}

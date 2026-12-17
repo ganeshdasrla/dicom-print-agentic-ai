@@ -1,0 +1,20 @@
+{
+  "application_version": "1.0.0",
+  "evidence_ids": [
+    "EV-010-A-1",
+    "EV-010-A-2",
+    "EV-010-D-1",
+    "EV-010-CONFIG",
+    "EV-010-JOB"
+  ],
+  "expected_resolution": "Populate called_ae_title from the approved peer profile",
+  "expected_root_cause": "Called AE Title is missing",
+  "incident_id": "INC-010",
+  "modality": "MR",
+  "scenario_id": "SCN-010",
+  "symptoms": [
+    "CONFIGURATION_MISSING"
+  ],
+  "synthetic": true,
+  "title": "Missing mandatory configuration"
+}

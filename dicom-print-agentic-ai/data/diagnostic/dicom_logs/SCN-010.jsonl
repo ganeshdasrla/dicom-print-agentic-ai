@@ -1,0 +1,1 @@
+{"evidence_id":"EV-010-D-1","timestamp":"2026-01-01T00:10:00Z","level":"ERROR","job_id":"JOB-010","scenario_id":"SCN-010","component":"simulated_dimse","event":"NOT_ATTEMPTED_MISSING_CONFIG","message":"SIMULATED ONLY: NOT_ATTEMPTED_MISSING_CONFIG. Called AE Title is missing","modality":"MR","application_version":"1.0.0","synthetic":true,"protocol_origin":"simulated"}

@@ -1,0 +1,20 @@
+{
+  "case_id": "EVAL-005",
+  "expected_resolution": "Restore documented peer address and port after approval",
+  "expected_root_cause": "Malformed IP address and out-of-range port",
+  "expected_rule_codes": [
+    "INVALID_ENDPOINT"
+  ],
+  "input_job_ids": [
+    "JOB-005"
+  ],
+  "required_evidence_ids": [
+    "EV-005-A-1",
+    "EV-005-A-2",
+    "EV-005-D-1",
+    "EV-005-CONFIG",
+    "EV-005-JOB"
+  ],
+  "scenario_id": "SCN-005",
+  "synthetic": true
+}

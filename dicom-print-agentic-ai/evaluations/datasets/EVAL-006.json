@@ -1,0 +1,20 @@
+{
+  "case_id": "EVAL-006",
+  "expected_resolution": "Select 14INX17IN supported by the synthetic peer",
+  "expected_root_cause": "Selected film size is absent from the synthetic peer profile",
+  "expected_rule_codes": [
+    "UNSUPPORTED_FILM_SIZE"
+  ],
+  "input_job_ids": [
+    "JOB-006"
+  ],
+  "required_evidence_ids": [
+    "EV-006-A-1",
+    "EV-006-A-2",
+    "EV-006-D-1",
+    "EV-006-CONFIG",
+    "EV-006-JOB"
+  ],
+  "scenario_id": "SCN-006",
+  "synthetic": true
+}

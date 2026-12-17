@@ -1,0 +1,20 @@
+{
+  "application_version": "1.0.0",
+  "evidence_ids": [
+    "EV-008-A-1",
+    "EV-008-A-2",
+    "EV-008-D-1",
+    "EV-008-CONFIG",
+    "EV-008-JOB"
+  ],
+  "expected_resolution": "Review the peer calling AE allowlist and authorize SYNTH_CT after approval",
+  "expected_root_cause": "Synthetic peer does not authorize the calling AE",
+  "incident_id": "INC-008",
+  "modality": "CT",
+  "scenario_id": "SCN-008",
+  "symptoms": [
+    "ASSOCIATION_REJECTED"
+  ],
+  "synthetic": true,
+  "title": "DICOM association rejection"
+}

@@ -1,0 +1,20 @@
+{
+  "case_id": "EVAL-012",
+  "expected_resolution": "Migrate to profile 2 and validate against the approved software compatibility matrix",
+  "expected_root_cause": "Application 2.0 requires profile 2 but migrated configuration remains profile 1",
+  "expected_rule_codes": [
+    "UPGRADE_INCOMPATIBILITY"
+  ],
+  "input_job_ids": [
+    "JOB-012"
+  ],
+  "required_evidence_ids": [
+    "EV-012-A-1",
+    "EV-012-A-2",
+    "EV-012-D-1",
+    "EV-012-CONFIG",
+    "EV-012-JOB"
+  ],
+  "scenario_id": "SCN-012",
+  "synthetic": true
+}

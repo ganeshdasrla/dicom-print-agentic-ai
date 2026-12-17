@@ -1,0 +1,20 @@
+{
+  "application_version": "1.0.0",
+  "evidence_ids": [
+    "EV-007-A-1",
+    "EV-007-A-2",
+    "EV-007-D-1",
+    "EV-007-CONFIG",
+    "EV-007-JOB"
+  ],
+  "expected_resolution": "Set BitsStored and HighBit consistently with BitsAllocated",
+  "expected_root_cause": "BitsStored exceeds BitsAllocated in the synthetic image box",
+  "incident_id": "INC-007",
+  "modality": "MR",
+  "scenario_id": "SCN-007",
+  "symptoms": [
+    "IMAGE_BOX_INVALID"
+  ],
+  "synthetic": true,
+  "title": "Invalid Image Box attributes"
+}

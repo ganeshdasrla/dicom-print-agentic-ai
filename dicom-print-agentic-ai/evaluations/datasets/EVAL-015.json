@@ -1,0 +1,25 @@
+{
+  "case_id": "EVAL-015",
+  "expected_resolution": "Align the MR film size with the approved modality-specific profile and retain CT as a control",
+  "expected_root_cause": "MR selects 8INX10IN unsupported by the peer while CT selects supported 14INX17IN",
+  "expected_rule_codes": [
+    "UNSUPPORTED_FILM_SIZE"
+  ],
+  "input_job_ids": [
+    "JOB-015",
+    "JOB-015-CT"
+  ],
+  "required_evidence_ids": [
+    "EV-015-A-1",
+    "EV-015-A-2",
+    "EV-015-D-1",
+    "EV-015-A-3",
+    "EV-015-D-2",
+    "EV-015-CT-CONFIG",
+    "EV-015-CT-JOB",
+    "EV-015-CONFIG",
+    "EV-015-JOB"
+  ],
+  "scenario_id": "SCN-015",
+  "synthetic": true
+}

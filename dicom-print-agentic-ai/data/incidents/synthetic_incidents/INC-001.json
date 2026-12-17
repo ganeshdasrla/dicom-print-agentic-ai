@@ -1,0 +1,20 @@
+{
+  "application_version": "1.0.0",
+  "evidence_ids": [
+    "EV-001-A-1",
+    "EV-001-A-2",
+    "EV-001-D-1",
+    "EV-001-CONFIG",
+    "EV-001-JOB"
+  ],
+  "expected_resolution": "Retain validated configuration and record the baseline",
+  "expected_root_cause": "No fault; MR configuration matches synthetic peer",
+  "incident_id": "INC-001",
+  "modality": "MR",
+  "scenario_id": "SCN-001",
+  "symptoms": [
+    "CONFIGURATION_VALIDATED"
+  ],
+  "synthetic": true,
+  "title": "Successful MR configuration"
+}

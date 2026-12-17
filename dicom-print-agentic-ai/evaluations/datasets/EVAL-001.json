@@ -1,0 +1,18 @@
+{
+  "case_id": "EVAL-001",
+  "expected_resolution": "Retain validated configuration and record the baseline",
+  "expected_root_cause": "No fault; MR configuration matches synthetic peer",
+  "expected_rule_codes": [],
+  "input_job_ids": [
+    "JOB-001"
+  ],
+  "required_evidence_ids": [
+    "EV-001-A-1",
+    "EV-001-A-2",
+    "EV-001-D-1",
+    "EV-001-CONFIG",
+    "EV-001-JOB"
+  ],
+  "scenario_id": "SCN-001",
+  "synthetic": true
+}

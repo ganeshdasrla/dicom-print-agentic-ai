@@ -1,0 +1,18 @@
+{
+  "case_id": "EVAL-003",
+  "expected_resolution": "Retain successful job as a comparison baseline",
+  "expected_root_cause": "No fault; DXR job completed",
+  "expected_rule_codes": [],
+  "input_job_ids": [
+    "JOB-003"
+  ],
+  "required_evidence_ids": [
+    "EV-003-A-1",
+    "EV-003-A-2",
+    "EV-003-D-1",
+    "EV-003-CONFIG",
+    "EV-003-JOB"
+  ],
+  "scenario_id": "SCN-003",
+  "synthetic": true
+}

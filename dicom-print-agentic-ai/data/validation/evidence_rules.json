@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "requirements": [
+    "Evidence IDs must be unique",
+    "Referenced record or JSON pointer must exist and match quoted content",
+    "Modality and application version must match the referenced source",
+    "Synthetic ground truth does not constitute independent verification",
+    "Recommendations require supporting evidence and human approval for changes"
+  ],
+  "reflection_decisions": [
+    "ACCEPT",
+    "REINVESTIGATE",
+    "INSUFFICIENT_EVIDENCE",
+    "ESCALATE"
+  ],
+  "future_max_reinvestigations": 3
+}

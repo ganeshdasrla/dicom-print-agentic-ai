@@ -1,0 +1,1 @@
+{"evidence_id":"EV-002-D-1","timestamp":"2026-01-01T00:02:00Z","level":"INFO","job_id":"JOB-002","scenario_id":"SCN-002","component":"simulated_dimse","event":"N_ACTION_SUCCESS","message":"SIMULATED ONLY: N_ACTION_SUCCESS. No fault; CT job completed","modality":"CT","application_version":"1.0.0","synthetic":true,"protocol_origin":"simulated"}
